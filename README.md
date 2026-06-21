@@ -127,7 +127,7 @@ Task management application built for a client to organize and track work items.
 ## 🚀 Personal Projects
 
 <p align="center">
-  <em>Check out my pinned repositories on GitHub for live demos and source code 👇</em>
+  <em>Check out my repositories on GitHub for live demos and source code 👇</em>
 </p>
 
 <p align="center">
