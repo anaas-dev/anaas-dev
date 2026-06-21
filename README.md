@@ -136,8 +136,6 @@ Task management application built for a client to organize and track work items.
   </a>
 </p>
 
-> 💡 **Tip:** Pin your top 4–6 personal repositories on your GitHub profile (Customize your pins) so they show up automatically above this section as cards.
-
 <br>
 
 ## 📫 Let's Connect
